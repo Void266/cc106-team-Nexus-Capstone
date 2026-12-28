@@ -1,7 +1,7 @@
 # cc106-team-Nexus-Capstone
 
-# Team Roster:
-_** Product Owner: Ponce, Henry Jones S.
+## Team Roster:
+### **Product Owner**: Ponce, Henry Jones S.
 Scrum Master: Dela Cruz, Michel
 Developers: Olarte,
 
