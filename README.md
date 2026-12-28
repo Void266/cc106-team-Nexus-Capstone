@@ -2,8 +2,8 @@
 
 ## Team Roster:
 ### **Product Owner**: Ponce, Henry Jones S.
-Scrum Master: Dela Cruz, Michel
-Developers: Olarte,
+### **Scrum Master**: Dela Cruz, Michael O
+### **Developers**: Olarte, Ivan Jefferson A Olarte
 
 Here is the complete project general summary:
 Project Vision: A collaborative open-source platform combining repository hosting with a browser-based IDE.
