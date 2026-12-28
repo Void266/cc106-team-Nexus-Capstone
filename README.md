@@ -1,6 +1,6 @@
 # cc106-team-Nexus-Capstone
 
-##Team Roster:
+#Team Roster:
 Product Owner: Ponce, Henry Jones S.
 Scrum Master: Dela Cruz, Michel
 Developers: Olarte,
@@ -8,7 +8,7 @@ Developers: Olarte,
 Here is the complete project general summary:
 Project Vision: A collaborative open-source platform combining repository hosting with a browser-based IDE.
 
-##Core Features:
+#Core Features:
 •	Open-Source Repository: Users can upload programs/projects to share with the community, allowing others to study, reference, and build upon existing code for research or capstone projects.
 
 •	Browser-Based IDE: An integrated development environment supporting languages like Python and Java, enabling users to write, compile, and test code directly within the platform. It also prompts users on necessary local requirements or libraries needed for efficient execution.
